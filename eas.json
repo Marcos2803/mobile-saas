@@ -1,0 +1,36 @@
+{
+  "cli": {
+    "version": ">= 16.18.0",
+    "appVersionSource": "local"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "channel": "development",
+      "env": {
+        "EXPO_PUBLIC_LEGACY_COMPATIBILITY_MOBILE_CURRENT_PLAN_HYDRATION_ENABLED": "false"
+      }
+    },
+    "preview": {
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      },
+      "channel": "preview",
+      "env": {
+        "EXPO_PUBLIC_LEGACY_COMPATIBILITY_MOBILE_CURRENT_PLAN_HYDRATION_ENABLED": "false"
+      }
+    },
+    "production": {
+      "autoIncrement": true,
+      "channel": "production",
+      "env": {
+        "EXPO_PUBLIC_LEGACY_COMPATIBILITY_MOBILE_CURRENT_PLAN_HYDRATION_ENABLED": "false"
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}
